@@ -395,6 +395,466 @@ header .btn {
     line-height: 29px;
     font-size: 24px;
 }
+
+/* =========================================
+   MY CLIENT EXPERIENCE
+========================================= */
+
+#client-experience {
+    padding: 90px 20px;
+    background: #f7f8fa;
+}
+
+.client-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-label,
+.business-label {
+    display: inline-block;
+    color: #a66b32;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    color: #202b3c;
+    margin-bottom: 15px;
+}
+
+.section-heading > p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.client-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 40px;
+    text-align: left;
+    border: 1px solid #e8e8e8;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.client-card:hover {
+    transform: translateY(-5px);
+}
+
+.client-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.client-type {
+    font-size: 12px;
+    color: #a66b32;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.client-card-header h3 {
+    color: #202b3c;
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.client-role {
+    margin: 0;
+    color: #777;
+}
+
+.client-date {
+    color: #555;
+    background: #f2f3f5;
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.client-details {
+    display: grid;
+    gap: 25px;
+    padding: 30px 0;
+}
+
+.client-details h4 {
+    color: #202b3c;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.client-details p {
+    margin: 0;
+    line-height: 1.8;
+}
+
+.client-details ul {
+    padding-left: 22px;
+    color: #666;
+    line-height: 2;
+}
+
+.client-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.client-tech span {
+    padding: 8px 14px;
+    border-radius: 6px;
+    background: #f0f2f5;
+    color: #34445b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.client-footer {
+    border-top: 1px solid #eee;
+    padding-top: 22px;
+}
+
+.client-footer p {
+    margin: 0 0 20px;
+}
+
+.client-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.client-links a {
+    color: #202b3c;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 16px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.client-links a:hover {
+    background: #202b3c;
+    color: white;
+}
+
+.client-note {
+    margin: 35px 0 15px;
+}
+
+.client-cta {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #202b3c;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.client-cta:hover {
+    background: #a66b32;
+}
+
+
+/* =========================================
+   TAH'S WEBDEV BUSINESS SECTION
+========================================= */
+
+#tahs-webdev {
+    padding: 100px 20px;
+    background: #151d2b;
+    color: white;
+}
+
+.business-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.business-intro {
+    max-width: 850px;
+    margin: 0 auto 80px;
+}
+
+.business-label {
+    color: #d7a66c;
+}
+
+.business-intro h2 {
+    font-size: 55px;
+    color: white;
+    margin-bottom: 18px;
+}
+
+.business-intro h2 span {
+    color: #d7a66c;
+}
+
+.business-intro h3 {
+    font-size: 23px;
+    color: #e4e8ef;
+    margin-bottom: 15px;
+}
+
+.business-intro p {
+    color: #bfc7d3;
+    line-height: 1.9;
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+.business-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.business-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.business-btn.primary {
+    background: #d7a66c;
+    color: #151d2b;
+}
+
+.business-btn.secondary {
+    border: 1px solid #8993a3;
+    color: white;
+}
+
+.business-btn:hover {
+    transform: translateY(-4px);
+}
+
+.business-content > h3,
+.business-process > h3 {
+    font-size: 30px;
+    margin-bottom: 35px;
+    color: white;
+}
+
+.business-services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.business-service {
+    text-align: left;
+    padding: 30px;
+    background: #202c3e;
+    border: 1px solid #344154;
+    border-radius: 13px;
+    transition: 0.3s ease;
+}
+
+.business-service:hover {
+    transform: translateY(-6px);
+    border-color: #d7a66c;
+}
+
+.business-service i {
+    font-size: 32px;
+    color: #d7a66c;
+    margin-bottom: 20px;
+}
+
+.business-service h4 {
+    font-size: 19px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.business-service p {
+    color: #bfc7d3;
+    margin: 0;
+    line-height: 1.8;
+}
+
+.business-process {
+    margin-top: 90px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.process-item {
+    text-align: left;
+    padding: 20px;
+    border-top: 2px solid #d7a66c;
+    background: #202c3e;
+    border-radius: 0 0 10px 10px;
+}
+
+.process-item span {
+    display: inline-block;
+    font-size: 27px;
+    font-weight: 700;
+    color: #d7a66c;
+    margin-bottom: 15px;
+}
+
+.process-item h4 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.process-item p {
+    color: #bfc7d3;
+    margin: 0;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.business-bottom {
+    margin-top: 85px;
+    padding: 45px 20px;
+    background: #202c3e;
+    border: 1px solid #344154;
+    border-radius: 15px;
+}
+
+.business-bottom h3 {
+    color: white;
+    font-size: 29px;
+}
+
+.business-bottom p {
+    color: #bfc7d3;
+    margin: 15px 0 25px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 767px) {
+
+    #client-experience {
+        padding: 55px 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .client-card {
+        padding: 22px;
+    }
+
+    .client-card-header h3 {
+        font-size: 22px;
+    }
+
+    .client-date {
+        display: inline-block;
+    }
+
+    .client-details ul {
+        line-height: 1.8;
+    }
+
+    .client-links {
+        flex-direction: column;
+    }
+
+    .client-links a {
+        text-align: center;
+    }
+
+    #tahs-webdev {
+        padding: 65px 15px;
+    }
+
+    .business-intro {
+        margin-bottom: 55px;
+    }
+
+    .business-intro h2 {
+        font-size: 38px;
+    }
+
+    .business-intro h3 {
+        font-size: 19px;
+    }
+
+    .business-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .business-services {
+        grid-template-columns: 1fr;
+    }
+
+    .business-service {
+        padding: 24px;
+    }
+
+    .business-content > h3,
+    .business-process > h3 {
+        font-size: 25px;
+    }
+
+    .business-process {
+        margin-top: 60px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .business-bottom {
+        margin-top: 55px;
+        padding: 30px 15px;
+    }
+
+    .business-bottom h3 {
+        font-size: 24px;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .business-services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
 #getConnected {
     width: 100%;
     display: flex;
