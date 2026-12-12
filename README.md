@@ -6,9 +6,9 @@ A responsive personal portfolio website built with HTML, CSS and JavaScript to s
 
 ## 🌐 Live Demo
 
-🔗 Portfolio Website: https://coursesellerbd25-commits.github.io/My-Portfolio-2025/
+🔗 Portfolio Website: https://coursesellerbd25-commits.github.io/My-Portfolio-2026/
 
-🔗 GitHub Repository: https://github.com/coursesellerbd25-commits/My-Portfolio-2025
+🔗 GitHub Repository: https://github.com/coursesellerbd25-commits/My-Portfolio-2026
 
 ---
 
