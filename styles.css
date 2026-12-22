@@ -89,6 +89,305 @@ header img {
 .container8 {
     padding-top: 330px;
 }
+/* =========================================
+   TAH'S WEBDEV PRODUCT SHOWCASE
+========================================= */
+
+#webdev-showcase {
+    padding: 70px 25px;
+    background: #151d2b;
+    overflow: hidden;
+}
+
+.showcase-container {
+    width: 100%;
+    max-width: 1450px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.8fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+/* =========================================
+   CAROUSEL
+========================================= */
+
+.showcase-carousel {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+.showcase-viewport {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #202c3e;
+
+    border: 1px solid #344154;
+
+    box-shadow: 0 15px 40px
+        rgba(0, 0, 0, 0.3);
+}
+
+.showcase-track {
+    display: flex;
+    transition: transform 0.6s ease-in-out;
+}
+
+.showcase-slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    aspect-ratio: 16 / 9;
+}
+
+.showcase-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    background: #202c3e;
+}
+
+/* =========================================
+   PREVIOUS & NEXT BUTTONS
+========================================= */
+
+.showcase-prev,
+.showcase-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 44px;
+    height: 44px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(21, 29, 43, 0.85);
+    color: white;
+
+    cursor: pointer;
+    font-size: 18px;
+
+    transition: 0.3s ease;
+    z-index: 5;
+}
+
+.showcase-prev {
+    left: 15px;
+}
+
+.showcase-next {
+    right: 15px;
+}
+
+.showcase-prev:hover,
+.showcase-next:hover {
+    background: #d7a66c;
+    color: #151d2b;
+}
+
+/* =========================================
+   NAVIGATION DOTS
+========================================= */
+
+.showcase-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.showcase-dot {
+    width: 10px;
+    height: 10px;
+
+    padding: 0;
+    border: none;
+    border-radius: 20px;
+
+    background: #647084;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.showcase-dot.active {
+    width: 30px;
+    background: #d7a66c;
+}
+
+/* =========================================
+   PRODUCT INFORMATION
+========================================= */
+
+.showcase-info {
+    text-align: left;
+}
+
+.showcase-label {
+    display: inline-block;
+
+    color: #d7a66c;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.showcase-info h2 {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.showcase-info h3 {
+    font-size: 23px;
+    color: #d7a66c;
+    margin-bottom: 20px;
+}
+
+.showcase-info p {
+    color: #bfc7d3;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 0 15px;
+}
+
+/* =========================================
+   TECHNOLOGY TAGS
+========================================= */
+
+.showcase-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin: 22px 0;
+}
+
+.showcase-tags span {
+    padding: 8px 14px;
+
+    background: #202c3e;
+    border: 1px solid #344154;
+
+    color: #e4e8ef;
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 6px;
+}
+
+/* =========================================
+   PRODUCT CTA
+========================================= */
+
+.showcase-btn {
+    display: inline-block;
+
+    padding: 14px 24px;
+    margin-top: 10px;
+
+    background: #d7a66c;
+    color: #151d2b;
+
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.showcase-btn i {
+    margin-left: 8px;
+}
+
+.showcase-btn:hover {
+    background: #efbd83;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    .showcase-container {
+        grid-template-columns: 1.4fr 1fr;
+        gap: 25px;
+    }
+
+    .showcase-info h2 {
+        font-size: 36px;
+    }
+
+    .showcase-info h3 {
+        font-size: 19px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 767px) {
+
+    #webdev-showcase {
+        padding: 40px 15px;
+    }
+
+    .showcase-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .showcase-info {
+        text-align: center;
+    }
+
+    .showcase-info h2 {
+        font-size: 32px;
+    }
+
+    .showcase-info h3 {
+        font-size: 19px;
+    }
+
+    .showcase-info p {
+        font-size: 15px;
+    }
+
+    .showcase-tags {
+        justify-content: center;
+    }
+
+    .showcase-prev,
+    .showcase-next {
+        width: 32px;
+        height: 32px;
+        font-size: 13px;
+    }
+
+    .showcase-prev {
+        left: 8px;
+    }
+
+    .showcase-next {
+        right: 8px;
+    }
+
+}
 #about-carousel {
     position: relative;
     overflow: hidden;
