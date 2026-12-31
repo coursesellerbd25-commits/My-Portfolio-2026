@@ -1909,6 +1909,10 @@ header .btn {
     color: rgb(22, 181, 65) !important;
     transition: color 0.5s ease-in-out;
 }
+.fa-brands fa-facebook-messenger:hover{
+    color: blue !important;
+    transition: color 0.5s ease-in-out;
+}
 /* Mobile Responsive Styles - Only applies to screens < 768px */
 @media screen and (max-width: 767px) {
     /* Navigation */
